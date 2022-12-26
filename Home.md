@@ -2,7 +2,7 @@
 
 <img src="https://github.com/mufeez-amjad/avail/raw/master/assets/demo.gif" width="600" height="auto">
 
-### Features:
+### Features
 
 - Search for availabilities:
   - with a specific duration (e.g. one hour)
