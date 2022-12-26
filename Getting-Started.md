@@ -6,7 +6,7 @@
 
 ### Pre-built binary
 
-To install a pre-built binary, you can use the [install.sh](https://github.com/mufeez-amjad/avail/install.sh) script to install the binary from the latest release that is supported by your architecture and platform. The binary is installed to `$HOME/.local/bin`
+To install a pre-built binary, you can use the [install.sh](https://github.com/mufeez-amjad/avail/install.sh) script to install the binary from the latest release that is supported by your architecture and platform. The binary is installed to `$HOME/.local/bin`.
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/mufeez-amjad/avail/install.sh | sh -
@@ -39,3 +39,7 @@ To build and install:
 git clone https://github.com/mufeez-amjad/avail
 cargo install --force --path ./avail
 ```
+
+## Retrieving OAuth keys
+
+`avail` needs to retrieve event data from your calendar(s) to determine availability. To do this, you need to specify your OAuth keys in `avail`'s config file: `$HOME/.avail/conf.toml`.
