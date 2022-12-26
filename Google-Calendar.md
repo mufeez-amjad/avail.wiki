@@ -50,4 +50,8 @@ You should be signed in with the account you wish to use with avail before follo
 
 3. Select "OAuth client ID".
 
-4. 
+4. Select "Desktop app" in the application type dropdown and click "Create".
+
+5. A popup containing your client ID and client secret will appear. You will need to provide both to avail.
+
+<img src="https://user-images.githubusercontent.com/19630228/209519115-7d8938bb-ead6-46b1-8a5f-cd924e25ac4f.png" width="500" height="auto">
