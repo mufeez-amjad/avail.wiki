@@ -46,10 +46,19 @@ cargo install --force --path ./avail
 
 ### Google Calendar
 
-Here is a walkthrough you can follow to get set up:
-https://github.com/mufeez-amjad/avail/assets/GoogleCalendarOAuth.mp4
+Sign in to Google with the account you wish to use with avail and navigate to: https://console.cloud.google.com.
 
-Notes:
+Here is a walkthrough you can follow to get set up:
+
+<a href="https://youtu.be/oAxHg3zSGjE">
+    <img src="https://user-images.githubusercontent.com/19630228/209586081-35db0686-ac81-49b2-a6fa-84fb0ac12fd6.png" width="800" height="auto" />
+</a>
+
+<br>
+
+<br>
+
+**Notes:**
 - Required scope is `https://www.googleapis.com/auth/calendar`
 - If you wish to connect more Google accounts to avail, you can add them as test users.
 
