@@ -40,6 +40,25 @@ git clone https://github.com/mufeez-amjad/avail
 cargo install --force --path ./avail
 ```
 
-## Retrieving OAuth keys
+## Retrieving OAuth credentials
 
-`avail` needs to retrieve event data from your calendar(s) to determine availability. To do this, you need to specify your OAuth keys in `avail`'s config file: `$HOME/.avail/conf.toml`.
+`avail` needs to retrieve event data from your calendar(s) to determine availability. To do this, you need to specify your OAuth credentials in `avail`'s config file.
+
+### Google Calendar
+
+Here is a walkthrough you can follow to get set up:
+https://github.com/mufeez-amjad/avail/assets/GoogleCalendarOAuth.mp4
+
+Notes:
+- Required scope is `https://www.googleapis.com/auth/calendar`
+- If you wish to connect more Google accounts to avail, you can add them as test users.
+
+#### `avail` config
+
+Create/update the file at `$HOME/.avail/conf.toml` to have your credentials retrieved at the end of the walkthrough above:
+
+```toml
+[google]
+client_id = '<client_id>'
+client_secret = '<client_secret>'
+```
