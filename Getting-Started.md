@@ -26,9 +26,7 @@ To install Rust:
 # Install Rust
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
-# Add the Rust bin directory to your PATH
-echo 'export PATH="$HOME/.cargo/bin:$PATH"' >> ~/.bashrc
-source ~/.bashrc
+# Restart your terminal
 
 # Test the installation
 rustc --version
