@@ -16,7 +16,6 @@ Options:
   -V, --version              Print version information
 ```
 
-
 ## `avail accounts`
 
 ### add
@@ -31,6 +30,8 @@ Arguments:
 This command adds an account to `avail`.
 
 When running this command, you will have the option to choose between adding a Microsoft Outlook or Google Calendar account. After selecting an account, your web browser will launch and ask you to sign in through OAuth. After signing in, `avail` receives your OAuth access token and the account is successfully added.
+
+Your OAuth access token is stored in the underlying platform secure store (e.g Keychain for MacOS). If you receive a popup asking for keychain access, select "Always Allow" to not be asked again.
 
 **Note: after adding an account, you must run `avail calendars` to update the calendars cache.**
 
