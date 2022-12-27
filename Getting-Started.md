@@ -42,9 +42,9 @@ cargo install --force --path ./avail
 
 `avail` needs to retrieve event data from your calendar(s) to determine availability. To do this, you need to specify your OAuth credentials in `avail`'s config file.
 
-### Google Calendar
+### Google Calendar (< 2 minutes to setup)
 
-Sign in to Google with the account you wish to use with avail and navigate to: https://console.cloud.google.com.
+Sign in to Google with the account you wish to use with `avail` and navigate to https://console.cloud.google.com.
 
 Here is a walkthrough you can follow to get set up:
 
@@ -58,7 +58,7 @@ Here is a walkthrough you can follow to get set up:
 
 **Notes:**
 - Required scope is `https://www.googleapis.com/auth/calendar`
-- If you wish to connect more Google accounts to avail, you can add them as test users.
+- If you wish to connect more Google accounts to `avail`, you can add them as test users.
 
 #### `avail` config
 
@@ -66,6 +66,34 @@ Create/update the file at `$HOME/.avail/conf.toml` to have your credentials retr
 
 ```toml
 [google]
+client_id = '<client_id>'
+client_secret = '<client_secret>'
+```
+
+### Microsoft Outlook (< 1 minute to setup)
+
+Navigate to https://portal.azure.com/#home and sign in with the account you want to use with `avail`.
+
+Here is a walkthrough you can follow to get set up:
+
+<a href="https://youtu.be/TPVU8zwAUYU">
+    <img src="https://user-images.githubusercontent.com/19630228/209612869-97150ba5-2338-4e13-b382-e312d450f550.png" width="800" height="auto" />
+</a>
+
+<br>
+
+<br>
+
+**Notes:**
+- The redirect URL is `http://localhost:3003/redirect`
+- If you wish to connect more Google accounts to `avail`, you can add them as test users.
+
+#### `avail` config
+
+Create/update the file at `$HOME/.avail/conf.toml` to have your credentials retrieved at the end of the walkthrough above:
+
+```toml
+[microsoft]
 client_id = '<client_id>'
 client_secret = '<client_secret>'
 ```
