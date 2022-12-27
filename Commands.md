@@ -1,10 +1,7 @@
-```
-Usage: avail [OPTIONS] [COMMAND]
+## `avail`
 
-Commands:
-  accounts   Manages OAuth accounts (Microsoft Outlook and Google Calendar)
-  calendars  Allows specifying which calendars to use when querying, refreshes calendar cache for added accounts
-  help       Print this message or the help of the given subcommand(s)
+```
+Usage: avail [OPTIONS]
 
 Options:
       --start <START>        Start of search window in the form of MM/DD/YYYY (default now)
@@ -19,7 +16,8 @@ Options:
   -V, --version              Print version information
 ```
 
-## accounts
+
+## `avail accounts`
 
 ### add
 
@@ -54,3 +52,11 @@ Usage: avail accounts list
 ```
 
 This command lists all of the accounts connected to `avail`.
+
+## `avail calendars`
+
+```
+Usage: avail calendars
+```
+
+This command refreshes the calendars cache and allows you to select which calendars to use when determining availability and which calendar to use when creating hold events.
