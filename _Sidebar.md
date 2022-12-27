@@ -1,0 +1,6 @@
+* [Home](https://github.com/mufeez-amjad/avail/wiki)
+* [Getting Started](https://github.com/mufeez-amjad/avail/wiki/Getting-Started)
+  * [Installation](https://github.com/mufeez-amjad/avail/wiki/Getting-Started#installation)
+  * [Retrieving OAuth credentials](https://github.com/mufeez-amjad/avail/wiki/Getting-Started#retrieving-oauth-credentials)
+     * [Google Calendar](https://github.com/mufeez-amjad/avail/wiki/Getting-Started#google-calendar--2-minutes-to-setup)
+     * [Microsoft Outlook](https://github.com/mufeez-amjad/avail/wiki/Getting-Started#microsoft-outlook--1-minute-to-setup)
