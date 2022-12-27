@@ -38,7 +38,7 @@ git clone https://github.com/mufeez-amjad/avail
 cargo install --force --path ./avail
 ```
 
-## Retrieving OAuth credentials
+## Setting up OAuth
 
 `avail` needs to retrieve event data from your calendar(s) to determine availability. To do this, you need to specify your OAuth credentials in `avail`'s config file.
 
