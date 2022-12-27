@@ -4,3 +4,7 @@
   * [Retrieving OAuth credentials](https://github.com/mufeez-amjad/avail/wiki/Getting-Started#retrieving-oauth-credentials)
      * [Google Calendar](https://github.com/mufeez-amjad/avail/wiki/Getting-Started#google-calendar--2-minutes-to-setup)
      * [Microsoft Outlook](https://github.com/mufeez-amjad/avail/wiki/Getting-Started#microsoft-outlook--1-minute-to-setup)
+* [Commands](https://github.com/mufeez-amjad/avail/wiki/Commands)
+  * [`avail`](https://github.com/mufeez-amjad/avail/wiki/Commands#avail)
+  * [`avail accounts`](https://github.com/mufeez-amjad/avail/wiki/Commands#avail-accounts)
+  * [`avail calendars`](https://github.com/mufeez-amjad/avail/wiki/Commands#avail-calendars)
