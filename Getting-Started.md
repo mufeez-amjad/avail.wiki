@@ -86,7 +86,6 @@ Here is a walkthrough you can follow to get set up:
 
 **Notes:**
 - The redirect URL is `http://localhost:3003/redirect`
-- If you wish to connect more Google accounts to `avail`, you can add them as test users.
 
 #### `avail` config
 
