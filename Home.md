@@ -16,11 +16,14 @@
 
 Suppose you have to provide availability next week for an hour long interview. You can use `avail` to quickly and easily determine your availability.
 
-Here's your calendar:
+**Your calendar:**
 
 <img src="https://user-images.githubusercontent.com/19630228/209739369-510590ba-6f61-4cc1-bca5-6b5496ba5774.png" width="800" height="auto">
 
+**Running `avail`:**
+
 <img src="https://github.com/mufeez-amjad/avail/raw/master/assets/example.gif" width="800" height="auto">
 
+You can now paste the availability in your email and your calendar has been updated with added HOLD events for those times.
 
-
+<img src="https://user-images.githubusercontent.com/19630228/209742090-fdcc3aed-6e77-4fde-a1dc-617ebb25a5b9.png" width="800" height="auto">
