@@ -24,6 +24,9 @@ Suppose you have to provide availability next week for an hour long interview. Y
 
 <img src="https://github.com/mufeez-amjad/avail/raw/master/assets/example.gif" width="800" height="auto">
 
-You can now paste the availability in your email and your calendar has been updated with added HOLD events for those times.
+<br>
+<br>
+
+You can now paste the availability in your email and your calendar has been updated with added HOLD events for those times:
 
 <img src="https://user-images.githubusercontent.com/19630228/209742090-fdcc3aed-6e77-4fde-a1dc-617ebb25a5b9.png" width="800" height="auto">
