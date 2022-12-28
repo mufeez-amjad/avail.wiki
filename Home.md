@@ -11,3 +11,16 @@
   - across any number of calendars associated with a Google or Microsoft account
 - Create hold events so you don't double book yourself
 - Copies formatted availability to system clipboard
+
+### Example
+
+Suppose you have to provide availability next week for an hour long interview. You can use `avail` to quickly and easily determine your availability.
+
+Here's your calendar:
+
+<img src="https://user-images.githubusercontent.com/19630228/209739369-510590ba-6f61-4cc1-bca5-6b5496ba5774.png" width="800" height="auto">
+
+<img src="https://github.com/mufeez-amjad/avail/raw/master/assets/example.gif" width="800" height="auto">
+
+
+
