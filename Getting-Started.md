@@ -48,7 +48,7 @@ Sign in to Google with the account you wish to use with `avail` and navigate to 
 
 Here is a walkthrough you can follow to get set up:
 
-<a href="https://youtu.be/oAxHg3zSGjE">
+<a href="https://youtu.be/iI4KabAKeHM">
     <img src="https://user-images.githubusercontent.com/19630228/209586081-35db0686-ac81-49b2-a6fa-84fb0ac12fd6.png" width="800" height="auto" />
 </a>
 
