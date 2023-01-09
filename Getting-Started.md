@@ -9,7 +9,7 @@
 To install a pre-built binary, you can use the [install.sh](https://github.com/mufeez-amjad/avail/blob/master/install.sh) script to install the binary from the latest release that is supported by your architecture and platform. The binary is installed to `$HOME/.local/bin`.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mufeez-amjad/avail/install.sh | sh -
+curl -fsSL https://raw.githubusercontent.com/mufeez-amjad/avail/master/install.sh | sh -
 ```
 
 Alternatively, you may install the binary manually:
